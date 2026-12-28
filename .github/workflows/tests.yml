@@ -1,0 +1,22 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    # Everything runs against a pretend Mac, so Linux will do.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y lua5.4
+      - name: Arranging windows
+        run: lua5.4 tests/test.lua
+      - name: Installing and uninstalling
+        run: bash tests/scripts.sh
+      - name: Shell scripts
+        run: shellcheck ./*.sh tests/*.sh
