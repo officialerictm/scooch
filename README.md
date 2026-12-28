@@ -169,3 +169,7 @@ No code from these projects is included.
 ## License
 
 [MIT](LICENSE) © 2026 Eric Martin
+
+---
+
+Designed by Eric Martin, built with Claude.
