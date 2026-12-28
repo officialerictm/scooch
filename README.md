@@ -35,6 +35,10 @@ Open a window, close one or switch stages, and Scooch does the rest.
   </tr>
 </table>
 
+## Why I built this
+
+I needed a frictionless way to manage my onscreen real estate, and I couldn't believe the lack of options.
+
 ## Everything by dragging
 
 - **Swap two windows:** drag one by its title bar and drop it on the other. The spot it would take lights up.
